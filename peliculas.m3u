@@ -119,6 +119,18 @@ http://192.168.1.125:8080/Los_Hermanos_Demolicion.mkv
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/ultima_bala.jpeg" ,La ultima bala
 http://192.168.1.125:8080/One_Last_Shot.mkv
 
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/street.jpeg" ,StreetFighter
+http://192.168.1.125:8080/STREETFIGHTER.mkv
+
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/a_cualquier_precio.jpeg" ,A Cualquier Precio
+http://192.168.1.125:8080/A_Cualquier_Precio.mkv
+
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/ajuste.jpeg" ,Ajuste de Cuentas
+http://192.168.1.125:8080/Reckless.mkv
+
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/Corazon.jpeg" ,En El Corazon De La Bestia
+http://192.168.1.125:8080/Corazon_de_la_Bestia.mkv
+
 #EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/Zona_cero.jpeg" ,Zona Cero 4k
 http://192.168.1.125:8080/Colony_4k.mkv
 
