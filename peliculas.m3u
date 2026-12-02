@@ -131,19 +131,25 @@ http://192.168.1.125:8080/Reckless.mkv
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/Corazon.jpeg" ,En El Corazon De La Bestia
 http://192.168.1.125:8080/Corazon_de_la_Bestia.mkv
 
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/clayface.jpeg" ,Clayface
+http://192.168.1.125:8080/Clayface.mkv
+
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/bolsa.jpeg" ,Mision Bolsa Magica
+http://192.168.1.125:8080/Bolsa_Magica.mkv
+
 #EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/Zona_cero.jpeg" ,Zona Cero 4k
 http://192.168.1.125:8080/Colony_4k.mkv
 
-#EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/Re.jpeg" ,Resident Evil 4k
+#EXTINF:-1 group-title="Peliculas"  tvg-logo="http://192.168.1.125:8080/Re.jpeg" ,Resident Evil 4k
 http://192.168.1.125:8080/Resident_Evil_4k.mkv
 
-#EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/Evil-Dead-Burn.jpeg" ,Evil Dead En LLamas 4k
+#EXTINF:-1 group-title="Peliculas"  tvg-logo="http://192.168.1.125:8080/Evil-Dead-Burn.jpeg" ,Evil Dead En LLamas 4k
 http://192.168.1.125:8080/Evil_Dead_Burn.mkv
 
-#EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/La_Rebelion.jpeg" ,La Rebelion 4k
+#EXTINF:-1 group-title="Peliculas"  tvg-logo="http://192.168.1.125:8080/La_Rebelion.jpeg" ,La Rebelion 4k
 http://192.168.1.125:8080/The_Uprising.mkv
 
-#EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/motin.jpeg" ,El Motin 4k
+#EXTINF:-1 group-title="Peliculas"  tvg-logo="http://192.168.1.125:8080/motin.jpeg" ,El Motin 4k
 http://192.168.1.125:8080/El_Motin.mkv
 
 #EXTINF:-1 subs="http://192.168.1.125:8080/Lawrence_of_Arabia.srt" group-title="Peliculas" group-title="4k" group-title="Clasicos 4k" tvg-logo="http://192.168.1.125:8080/lawrence_de_arabia.jpeg" ,Lawrence de Arabia (1962) 4k
