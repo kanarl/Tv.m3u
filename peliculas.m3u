@@ -137,7 +137,10 @@ http://192.168.1.125:8080/Clayface.mkv
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/bolsa.jpeg" ,Mision Bolsa Magica
 http://192.168.1.125:8080/Bolsa_Magica.mkv
 
-#EXTINF:-1 group-title="Peliculas" group-title="4k" tvg-logo="http://192.168.1.125:8080/Zona_cero.jpeg" ,Zona Cero 4k
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/yo_soy_rocky.jpeg" ,Yo Soy Rocky
+http://192.168.1.125:8080/Yo_Soy_Rocky.mkv
+
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/Zona_cero.jpeg" ,Zona Cero 4k
 http://192.168.1.125:8080/Colony_4k.mkv
 
 #EXTINF:-1 group-title="Peliculas"  tvg-logo="http://192.168.1.125:8080/Re.jpeg" ,Resident Evil 4k
