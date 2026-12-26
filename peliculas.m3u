@@ -140,6 +140,12 @@ http://192.168.1.125:8080/Bolsa_Magica.mkv
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/yo_soy_rocky.jpeg" ,Yo Soy Rocky
 http://192.168.1.125:8080/Yo_Soy_Rocky.mkv
 
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/teheran.jpeg" ,Operacion Teheran
+http://192.168.1.125:8080/Operacio_Teheran.mkv
+
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/doomsday.jpeg" ,Avengers Doomsday (HdTs)
+http://192.168.1.125:8080/Avengers_Doomsday.mp4
+
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/Zona_cero.jpeg" ,Zona Cero 4k
 http://192.168.1.125:8080/Colony_4k.mkv
 
