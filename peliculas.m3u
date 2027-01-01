@@ -143,7 +143,7 @@ http://192.168.1.125:8080/Yo_Soy_Rocky.mkv
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/teheran.jpeg" ,Operacion Teheran
 http://192.168.1.125:8080/Operacion_Teheran.mkv
 
-#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/doomsday.jpeg" ,Avengers Doomsday (HdTs)
+#EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/doomsday.jpeg" ,Avengers Doomsday
 http://192.168.1.125:8080/Avengers_Doomsday.mkv
 
 #EXTINF:-1 group-title="Peliculas" tvg-logo="http://192.168.1.125:8080/Zona_cero.jpeg" ,Zona Cero 4k
